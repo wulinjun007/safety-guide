@@ -19,7 +19,7 @@ def build_offline():
     page = read("index.html").replace('lang="zh-Hans"', 'lang="zh-Hans" data-offline')
     page = re.sub(r'<link rel="preload".*?>|<meta property="og:image".*?>|<script src=.*?</script>', '', page)
     page = re.sub('<noscript>.*?</noscript>', '<noscript>离线阅读需要启用 JavaScript。</noscript>', page)
-    css = read("style.css")
+    css = read("style.css").replace('url("./assets/lessons.webp")', "none")
     page = page.replace('<link rel="stylesheet" href="./style.css">', '<style>\n' + css + '\n</style>')
     js = read("data.js") + '\n' + read("app.js")
     page = page.replace('</body>', '<script>\n' + js.replace('</script', '<\\/script') + '\n</script>\n</body>')

@@ -184,6 +184,76 @@ dd{color:var(--ink);font-size:15px;font-weight:550}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{body>*:not(dialog){display:none!important}dialog[open],.locked,body{position:static!important;display:block;width:100%;max-width:none;max-height:none;overflow:visible;margin:0;box-shadow:none;padding:0}dialog::backdrop{background:white}.dialogtop,.guideaction,.save,.related{display:none}.detailmain{padding:0;font-size:12pt}.originrow:after{content:attr(href);font-size:9pt;word-break:break-all}.originrow{display:block}.originrow svg{display:none}}
 
+.best{margin:26px 0 12px;background:#ebf5ff;padding:24px 28px;border-radius:20px;display:grid;gap:9px;color:#1b425d}
+.best strong{color:#0c2239;font-size:clamp(20px,2vw,27px);line-height:1.43;letter-spacing:-.025em}
+.best b{display:inline-flex;align-items:center;font-size:15px;font-weight:500;gap:4px;color:var(--blue);margin-top:6px}
+.best:hover b{text-decoration:underline}
+@media(max-width:720px){.best{padding:19px 20px;margin-top:19px}.best span{font-size:14px}.hasbest .libtitle p{display:none}}
+.entry.best{background:#eaf4ff;border:0;position:relative;padding:0}
+.best .bodylink{padding:23px 26px}
+.best .save{top:11px;right:12px;background:#fff9}
+.best .bodylink h3{font-size:16px;margin-right:28px;font-weight:500}
+.best b{font-weight:600}
+.guide-tools,.fast-help{display:flex;align-items:center;gap:8px}
+.guide-tools{margin-left:auto}
+.fast-help{color:#b22620;background:#fff0ef;height:38px;padding:0 15px;border-radius:22px;font-size:14px}
+.detailmain h2{text-wrap:balance}
+.detailmain .deck{margin-top:12px}
+.detailtag+.deck,.detailmain ol{margin-top:15px}
+.detailmain li{line-height:1.65}
+.dialogtop{padding:12px 17px 0}
+@media(max-width:720px){.best .bodylink{padding:16px 18px;gap:8px}.best .bodylink h3{font-size:15px;padding-right:7px}.fast-help{padding:0 12px;gap:5px}.detailtag{gap:5px}.detailmain h2{font-size:24px;margin-top:14px}.dialogtop{padding:8px 12px 0}.detailmain li{padding-block:13px}}
+@media print{.fast-help{display:none}}
+.reel{padding:12px 0 60px}
+.reel .sectionhead>span{color:var(--sub);font-size:14px}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.still{isolation:isolate;position:relative;width:100%;display:flex;justify-content:space-between;align-items:end;aspect-ratio:1.68;padding:17px;overflow:hidden;border-radius:22px;background:#e5e9f1}
+.still:before,.still:after{content:'';position:absolute;inset:0;z-index:-1}
+.still:before{background:none no-repeat 50% var(--pos)/auto 307%;transition:transform .45s cubic-bezier(.25,.8,.25,1)}
+.still:after{background:linear-gradient(0deg,#0006,transparent 55%)}
+.watch{border-radius:50%;color:#141d23;background:#fffffff5;display:grid;place-items:center;width:44px;height:44px}
+.time{font-size:14px;font-weight:600;color:white;text-shadow:0 1px 5px #0004}
+.features h3{font-size:clamp(18px,1.48vw,22px);letter-spacing:-.02em;line-height:1.42;margin:16px 0 8px}
+.features a span{font-size:15px;color:var(--blue)}
+.features a:hover span{text-decoration:underline}
+.cinema{width:min(840px,94vw)}
+.player{margin:16px auto}
+.player video{display:block;aspect-ratio:16/9;width:100%;background:#121519;border-radius:16px}
+.player small{display:block;color:var(--sub);font-size:13px;margin-top:9px}
+.cinema .primary{align-items:center;gap:7px;font-size:16px;padding-block:10px}
+.watchtext{color:var(--blue);margin:14px 0;font-size:16px;padding:13px 16px;background:var(--fog);border-radius:15px}
+.watchtext summary{cursor:pointer;font-weight:550}
+.detailtag{display:flex}
+@media(hover:hover){.still:hover:before{transform:scale(1.045)}}
+@media(max-width:720px){.features{grid-template-columns:1fr;gap:20px}.reel{padding-block:0 38px}.features h3{margin:11px 0 2px;font-size:19px}.reel .sectionhead>span{font-size:12px}.features a{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.features a span{white-space:nowrap;font-size:13px}.still{aspect-ratio:1.98;border-radius:18px}.reel .sectionhead h2{font-size:23px}}
+@media print{.watchtext,.reel,.player{display:none}}
+.plan{background:#f2f7f4;padding:17px 21px 22px;border-radius:16px;margin-top:16px}
+.plan h3{margin:0;font-size:19px}
+.plan p,.via{font-size:14px;color:var(--sub);margin-bottom:10px}
+.plan>div{display:flex;gap:12px;margin-top:13px;font-size:14px}
+.plan i{border-bottom:1px solid #809a8c;flex:1}
+dialog #notice{position:sticky;bottom:16px;margin:auto;left:auto;width:max-content;transform:none}
+dialog #notice:not(.show){display:none}
+button,a{-webkit-touch-callout:default;touch-action:manipulation}
+.dialogtop button,.save,.detailtag .save,.burger,.my{min-width:42px;min-height:42px}
+button:active,.theme:active{scale:.985}
+.dialogtop button,.save,.watch,.searchbox button,.theme{transition:scale .16s,background-color .16s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:rise .18s ease-out}.save.on svg{animation:rise .16s ease-out}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.theme:hover .art,.still:hover:before,button:active,.theme:active{transform:none!important;scale:none!important}}
+@media(max-width:380px){.wrap.topbar{width:94%;gap:3px}.my,.burger{min-width:35px}.headtools{gap:2px}.detailmain .topiclabel{font-size:12px}.fast-help{font-size:13px;padding-inline:10px}.guide-tools{gap:4px}}
+@media print{.plan{break-inside:avoid;border:1px solid #899;padding:12px}.plan>div{margin-top:8px}.detailmain li{padding-block:9px}.detailmain li:before{top:8px}.originrow{break-inside:avoid}#notice{display:none!important}}
+.inplace{color:#205984;font-size:14px;margin-right:auto;padding-left:12px}
+.captions{font-size:17px;line-height:1.68;margin:16px 0 4px;color:var(--ink)}
+.captions p{font-weight:400;margin-top:4px}
+.captions strong{font-weight:650}
+.watchtext .captions{font-size:16px}
+[hidden]{display:none!important}
+.watchtext[open]{color:var(--ink)}
+.cinema .deck{font-size:16px;color:var(--sub)}
+@media(max-width:460px){.cinema .detailmain{padding-inline:13px}.cinema .detailmain h2{font-size:21px}.watchtext[open]{margin-inline:-12px;padding-inline:10px}.player video{border-radius:10px}.cinema .primary{margin-top:14px;font-size:15px}.cinema .deck{font-size:15px}.detailmain .deck{font-size:16px}.reel .sectionhead{gap:6px}.features h3{font-size:18px}.cinema .captions{font-size:16px}.player small{font-size:12px}.best .bodylink{gap:10px}}
+@media print{*,*::before,*::after{animation:none!important;transition:none!important}dialog[open]{opacity:1!important;transform:none!important}.deck{margin-top:4px!important}.plan>div{font-size:12px}.detailmain h2{font-size:24px}.detailmain ol{margin-top:6px}.detailmain{font-size:11pt}.detailmain h3{margin-top:14px}.originrow{padding-block:6px}}
+
 </style>
 
 
@@ -203,11 +273,11 @@ const CONTENT = {
       "id": "child-1",
       "category": "child",
       "title": "商场里和孩子走散了，先找谁？",
-      "summary": "立即联系警方和商场安保，把最后见到孩子的位置说清楚。",
+      "summary": "立即报警，同时请商场服务台或安保人员帮忙。",
       "steps": [
-        "一旦发现孩子走失，立即向当地警方求助，并通知商场服务台或安保人员。请现场工作人员协助寻找。",
-        "先说明最后看见孩子的时间和地点，尽量具体到楼层、店铺或附近标志物，再说明孩子当时穿的衣服。",
-        "向警方补充孩子的姓名、年龄、身高和明显特征，例如是否戴眼镜。回忆不清的地方直接说明，不用等到资料齐全才求助。"
+        "请身边的人通知商场工作人员。你可以先对警方说“我的孩子走失了，我现在在……”",
+        "告诉警方何时、在哪里最后见到孩子，以及当时的衣着。如果记得，可以补充楼层或店名。",
+        "向警方补充孩子的姓名、年龄、身高和明显特征。不确定的地方直接说不确定。"
       ],
       "sources": [
         {
@@ -1947,20 +2017,71 @@ for(const [id,items] of Object.entries(relatedProjects)){
  }
 }
 const compact=v=>String(v).toLowerCase().replace(/[\s，、。？！,?]/g,'');
-function score(x,v){
- if(!v.trim())return 1;
+// Match everyday phrases only within the published library. No generated answers.
+const intentPatterns=[
+ ['conflict-3', /(?:战争|打仗|战火|冲突|战乱|战争新闻|战事)/, /(?:害怕|吓|担心|恐惧|焦虑|小朋友|小孩|孩子|娃|新闻)/, /(?:害怕|吓|担心|恐惧|焦虑|新闻|睡不着|问我)/],
+ ['conflict-2', /(?:战乱|逃难|离家|转移|逃离|撤离|逃命|避难|打仗|战争|逃跑)/,/(?:孩子|娃|儿子|小孩|女儿|宝宝|小朋友|小朋友|走散|儿童)/],
+ ['conflict-1', /(?:战乱|战时|战争|冲突|失联|打仗|战火|寻亲|战区|逃难|开战|战事)/],
+ ['child-3', /(?:霸凌|欺凌|欺负|排挤|校园暴力|被同学打|被打了|同学.{0,6}(?:打|骂|孤立|勒索))/],
+ ['child-2', /(?:网友|陌生人|网上|网聊|游戏里|线上|网络|私信|网游|孩子|小孩)/, /(?:住址|地址|照片|相片|自拍|定位|隐私|学校在哪|加好友|家庭信息|电话号|发图|视频聊天|要图)/],
+ ['child-1', /(?:小孩|小朋友|儿童|宝宝|孩子|娃|儿子|女儿|商场|超市|商店|小孩儿|小宝|幼儿|小童|小孩|孙子|孙女|闺女)/, /(?:走散|丢|走失|找不到|不见|失踪|看不到|没了|跑没影|没找到|走开|走丢|跑丢|离散)/],
+ ['outdoor-3', /(?:安全座椅|儿童座椅|安全带|带娃开车|儿童乘车|自驾|坐车|开车带|带孩子开车)/],
+ ['home-4', /(?:宠物|狗狗|猫咪|小猫|小狗|猫狗|猫|狗)/,/(?:撤|逃|避难|离开|家|转移|跑|灾)/],
+ ['home-3', /(?:煤气|燃气|天然气|液化气|瓦斯|臭鸡蛋味)/],
+ ['disaster-3', /(?:停电|断电|电停了|没电了|来不了电|没来电|停了电|停了好久的电)/],
+ ['disaster-2', /(?:洪水|积水|内涝|淹|洪灾|暴雨|水灾|水漫|大水|涨水|发洪|被水泡|水深|山洪)/],
+ ['disaster-1', /(?:地震|余震|屋子在晃|楼在晃|房子在摇|房子在晃|震感|震了)/],
+ ['health-1', /(?:倒下|晕倒|晕过去|昏倒|倒地|不省人事|没反应|无反应|叫不醒|失去意识|昏迷|不呼吸|没有呼吸|心脏骤停|心肺复苏|aed|突然倒了|晕了|倒在地上)/],
+ ['health-4', /(?:中毒|吃坏|上吐下泻|拉肚子|腹泻|呕吐|吃完.{0,5}吐|吃完.{0,4}肚子疼|肚子痛)/],
+ ['health-3', /(?:摔|跌|绊|滑倒|防滑|腿脚|起夜)/,/(?:老人|奶奶|爷爷|长辈|老年|爸|妈|外公|外婆|父母|家里|卫生间|跌倒|摔跤|防摔|起夜)/],
+ ['health-2', /(?:焦虑|失眠|睡不着|心慌|压力大|心情|睡不好|情绪|孤独|抑郁|总是担心|睡眠|老担心|心烦)/],
+ ['scam-1', /(?:快递|包裹|物流|快件|取件|运费|邮费|海关|补费|补款|配送|短信链接|邮政|快递员)/],
+ ['scam-2', /(?:转钱|打钱|借钱|转账|转帐|汇款|换号|换了号|新号码|冒充|电诈|换手机|转款|冒名|汇钱|骗钱|被骗|换了个号|换微信|发红包|代付)/],
+ ['alone-2', /(?:家暴|家庭暴力|伴侣|老公|男友|丈夫|男朋友|前任|另一半|对象|老婆|爱人|亲密关系)/,/(?:威胁|伤害|殴打|打我|被打|不敢回家|暴力|恐吓|家暴|动手|施暴|打人|控制|害怕)/],
+ ['alone-3', /(?:跟踪|跟着|尾随|有人跟|被跟|身后|跟了我|一路跟|夜路|走夜|夜归|跟在|夜里回家|晚上回家|跟了好久)/],
+ ['alone-1', /(?:独居|一个人住|自己住|自己租房|一个人租房|生病没人知道|独自住|独自生活|自己一个人|独自一人|一个人在家|没人发现|无人发现|独住|一个人生活)/],
+ ['outdoor-1', /(?:迷路|找不到.{0,5}路|迷失|走丢|迷方向|迷了路|走错路|找不着路|分不清方向|走偏|迷了方向|迷途|迷了|野外生存|野外求生|走失|失去方向|绕不出去|不认识路)/],
+ ['outdoor-2', /(?:徒步|爬山|进山|登山|独行|徒步旅行|远足|爬野山|户外出发|露营|去山里|行程计划|登高|独自去山)/],
+ ['home-1', /(?:着火|失火|起火|火灾|火警|消防|逃生|冒烟|着了火|着了大火)/],
+ ['home-2', /(?:剩饭|剩菜|冰箱|吃不完|冷藏|过夜|隔夜|打包|饭菜|剩下的菜|剩下的饭|剩的菜|剩的饭)/],
+ ['home-5', /(?:失业|没钱|裁员|被裁|丢了工作|没工作|房租|开支|没收入|没了工作|收入断|辞退|断供|没工资|丢工作|房贷|没了收入|被开除)/]
+];
+function getIntent(v){
+ const q=compact(v);
+ if(/(?:打仗|战乱|战争|战区).*(失联|找人|寻亲|联系不上)/.test(q))return 'conflict-1';
+ if(/^(?:失踪|走失|走丢|中毒|失联)$/.test(q))return '';
+ if(/预防走失|防走失|避免走散/.test(q))return 'conflict-2';
+ if(/没有迷路|没走丢|并未走失|没有走失|没有地震|并非地震/.test(q))return '';
+ if(/(?:煤气|燃气|天然气|液化气|瓦斯).*中毒/.test(q))return '';
+ if(/中毒/.test(q)&&!/(饭|食|吃|菜|餐|吐|拉|泻|食品|腹)/.test(q))return '';
+ return intentPatterns.find(([, ...tests])=>tests.every(r=>r.test(q)))?.[0]||'';
+}
+function query(v){
  const plain=v.trim().replace(/[?？。！!]+$/g,'').replace(/了?(应该|该|要)?(怎么办|怎么做|如何处理|怎么处理|如何应对|怎样处理|怎么应对|怎么自救|怎么求助|怎么办啊)$/,'').replace(/^(请问|如何|怎样|怎么|遇到了|发生了|遇到|我被|我想了解)/,'');
- const words=(plain.replace(/^(在|去)(野外|户外)/,'$2')||v.trim()).split(/\s+/).map(compact).filter(Boolean);
- if(!words.length)return 0;
- let fields=[x.title,alias[x.id]||alias[x.guide]||x.keywords||'',x.org||x.repo||'',x.summary||'',cats[x.category][0],(x.steps||[]).join('')+' '+(x.lang||'')+(x.region||'')+(x.learn||''),cats[x.category][4]].map(compact);
+ return {words:(plain.replace(/^(在|去)(野外|户外)/,'$2')||v.trim()).split(/\s+/).map(compact).filter(Boolean),id:getIntent(v)};
+}
+const searchFields=new Map(records.map(x=>[x,[x.title,alias[x.id]||alias[x.guide]||x.keywords||'',x.org||x.repo||'',x.summary||'',cats[x.category][0],(x.steps||[]).join('')+' '+(x.lang||'')+(x.region||'')+(x.learn||''),cats[x.category][4]].map(compact)]));
+function score(x,{words,id}){
+ if(!words.length)return 1;
+ if(id&&x.id===id)return 100;
+ const fields=searchFields.get(x);
  let sum=0;
- for(const w of words){let i=fields.findIndex(f=>f.includes(w));if(i<0)return 0;sum+=10-i}
+ for(const w of words){
+  const i=fields.findIndex(f=>f.includes(w));
+  if(i<0)return id&&x.guide===id?3:0;
+  sum+=10-i;
+ }
  return sum+(x.kind==='guides'?4:0)
 }
 const key='safety-guide:saved:v1';let saved=new Set();
 try{saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{}
 let noticeTimer;
-function notice(s){$('#notice').textContent=s;$('#notice').classList.add('show');clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$('#notice').classList.remove('show'),1900)}
+function notice(s){
+ if(dialog.open){
+  const node=dialog.querySelector('.inplace');
+  if(node){node.textContent=s;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>node.textContent='',1850);return}
+ }
+ const node=$('#notice');(dialog.open?dialog:document.body).appendChild(node);node.textContent=s;node.classList.add('show');clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>node.classList.remove('show'),1900)}
 const logo=()=>`<a class="logo" href="#home" aria-label="安心指南首页"><img alt="" width="31" height="34" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhIiB4Mj0iLjciIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMzJhYWZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDA2MWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTIwIDFjMyAwIDggMy41IDE2IDUuOCAyIC42IDMgMS45IDMgNC4xdjcuM2MwIDExLjctNy4zIDE5LjMtMTcuMiAyNC4xLTEuMi42LTIuNC42LTMuNiAwQzguMyAzNy41IDEgMjkuOSAxIDE4LjJ2LTcuM2MwLTIuMiAxLTMuNSAzLTQuMUMxMiA0LjUgMTcgMSAyMCAxWiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Im0yMCA3IDMuMyAxMC4yTDMzLjUgMjFsLTEwLjIgMy40TDIwIDM1bC0zLjMtMTAuNkw2LjUgMjFsMTAuMi0zLjhaIi8+PHBhdGggZmlsbD0iI2FjZGRmZiIgZD0iTTIwIDd2MTRsMy4zLTMuOFpNMjAgMzVWMjFsLTMuMyAzLjRaTTYuNSAyMUgyMGwtMy4zLTMuOFpNMzMuNSAyMUgyMGwzLjMgMy40WiIvPjwvc3ZnPgo=">安心指南</a>`;
 const external=(url,label,cl='ext')=>`<a class="${cl}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}${icon('arrow',16)}</a>`;
 function bookmark(x){let on=saved.has(x.key);return `<button type="button" class="save ${on?'on':''}" aria-label="${on?'取消收藏':'收藏'}${esc(x.title)}" aria-pressed="${on}" data-save="${esc(x.key)}">${icon('save',20)}</button>`}
@@ -1970,12 +2091,81 @@ function nav(page){
  $('#footer').innerHTML=`<div class="wrap ft"><div>${logo()}<p>供日常学习和准备使用。遇到紧急危险，请立即联系当地紧急服务。</p></div><div class="links"><button data-action="about">关于本站</button>${offline?'':'<a href="./offline.html" download="安心指南-离线版.html">'+icon('down',16)+'下载离线版</a>'}${external('https://github.com/wulinjun007/safety-guide','GitHub')}</div></div>`;
 }
 function searchForm(full=false,q=''){
- return `<form class="searchbox ${full?'heroform':''}" role="search">${icon('search',23)}<input aria-label="搜索指南、项目和资源" type="search" autocomplete="off" maxlength="96" placeholder="${full?'搜索安全问题、指南或开源项目':'搜索指南、项目和资源'}" value="${esc(q)}"><button aria-label="提交搜索" type="submit">${icon('forward',22)}</button></form>`
+ return `<form class="searchbox ${full?'heroform':''}" role="search">${icon('search',23)}<input aria-label="搜索指南、项目和资源" type="search" autocomplete="off" maxlength="96" placeholder="${full?'试试「找不到孩子了」':'搜索指南、项目和资源'}" value="${esc(q)}"><button aria-label="提交搜索" type="submit">${icon('forward',22)}</button></form>`
+}
+const films=[
+ {id:'child-1',title:'转身没看见孩子，先找谁？',short:'商场走失',alt:'孩子背着黄色书包，牵着大人的手走过商场',pos:'0%'},
+ {id:'outdoor-2',title:'独自徒步，谁知道你去哪了？',short:'徒步报备',alt:'山路旁的长椅上摊着地图和指南针',pos:'50%'},
+ {id:'scam-2',title:'亲友换号借钱，怎么核实？',short:'冒充亲友',alt:'一位长者在窗边打电话',pos:'100%'}
+];
+function reel(){
+ if(offline)return '';
+ return `<section class="reel" aria-label="安全短片"><div class="wrap">
+ <div class="sectionhead"><h2>18 秒看懂一件事</h2><span>有字幕 · 无声</span></div>
+ <div class="features">${films.map(f=>{
+  const g=guides.find(x=>x.id===f.id);
+  return `<article><button data-film="${f.id}" aria-label="播放短片《${f.title}》" class="still" style="--pos:${f.pos}"><span class="watch"><svg viewBox="0 0 20 20" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 4 Q5 2 7 3 L17 9 Q18 10 17 11 L7 17 Q5 18 5 16Z"/></svg></span><span class="time">0:18</span></button>
+  <a href="${esc(detailURL(g))}"><h3>${f.title}</h3><span>读文字版${icon('right',14)}</span></a></article>`
+ }).join('')}</div></div></section>`
+}
+const captions={
+ "child-1": [
+  [
+   "立刻报警",
+   "也请服务台或安保人员帮忙。不要等资料齐了再求助。"
+  ],
+  [
+   "回想最后一眼",
+   "告诉警方时间、楼层和附近的店。想不清楚的地方，直接说不确定。"
+  ],
+  [
+   "说清孩子的特征",
+   "告诉警方年龄、身高和衣着。背包、眼镜也可能是有用的线索。"
+  ]
+ ],
+ "outdoor-2": [
+  [
+   "写下计划",
+   "写清起点、路线和预计返回时间。先确认天气和步道状况。"
+  ],
+  [
+   "交给一位亲友",
+   "选一位不同行、能联系上的人。约好逾期失联时向谁求助。"
+  ],
+  [
+   "记得报平安",
+   "途中改变计划，尽快告诉对方。结束行程后，再联系一次。"
+  ]
+ ],
+ "scam-2": [
+  [
+   "先别转钱",
+   "对方催得再急，也先停一下。头像和声音都不能证明身份。"
+  ],
+  [
+   "用原号码回拨",
+   "结束当前聊天，自己打开通讯录。别用对方刚发来的新号码。"
+  ],
+  [
+   "联系其他亲友",
+   "找不到本人，就向共同亲友求证。若已被骗，尽快联系银行并报警。"
+  ]
+ ]
+};
+function player(f,auto=false){
+ const cues=captions[f.id].map(([title,text],i)=>`<div ${i?'hidden':''}><strong>${i+1}/3　${title}</strong><p>${text}</p></div>`).join('');
+ return `<div class="player"><video ${auto?'autoplay':''} controls playsinline preload="none" aria-label="${f.title}，无声，画面有中文字幕" src="./film/${f.id}.mp4"><track kind="captions" src="./film/${f.id}.vtt" srclang="zh" label="简体中文"></video><div class="captions">${cues}</div><small>无声短片 · 18 秒。无法播放时可直接阅读文字步骤。</small></div>`
+}
+function playFilm(id){
+ const f=films.find(x=>x.id===id);
+ if(!f||offline)return;
+ const g=guides.find(x=>x.id===id);
+ showDialog(`<div class="detailmain"><h2 id="dialogtitle">${f.title}</h2>${player(f,true)}<p class="deck">${esc(g.summary)}</p><a class="primary" href="${esc(detailURL(g))}">看完整步骤和原文${icon('right',16)}</a></div>`,'cinema');
 }
 function home(){
- return `<section class="hero"><div class="wrap"><div class="intro"><h1>有备，更安心。</h1><p>从日常安全到突发状况，找到实用的应对方法。</p>${searchForm(true)}<div class="popular"><span>常见问题</span>${['孩子走失','地震避险','独居安全','野外迷路'].map(t=>`<a href="#search?q=${encodeURIComponent(t)}">${t}</a>`).join('')}</div></div></div></section>
- <div class="wrap scenes">${topline('按场景探索','guides','全部指南')}<div class="themes">${Object.keys(cats).map(c=>`<a href="#guides?cat=${c}" class="theme" style="--tint:${cats[c][3]}"><div><h3>${cats[c][0]}</h3><p>${cats[c][1]}</p></div><span class="go">${icon('right',15)}</span>${art(c)}</a>`).join('')}</div></div>
- <section class="popularlist"><div class="wrap">${topline('日常安全问答','guides','查看全部')}<div class="answers">${['alone-3','home-2','scam-2','health-1','conflict-1','outdoor-1'].map(k=>{const g=guides.find(y=>y.id===k);return `<a href="${detailURL(g)}"><span class="artbox" style="background:${cats[g.category][3]}">${art(g.category)}</span><strong>${esc(g.title)}</strong>${icon('right')}</a>`}).join('')}</div></div></section>
+ return `<section class="hero"><div class="wrap"><div class="intro"><h1>有备，更安心。</h1><p>孩子走散、夜路被跟踪，第一步该怎么做？</p>${searchForm(true)}<div class="popular"><span>常见问题</span>${['孩子走失','地震避险','独居安全','野外迷路'].map(t=>`<a href="#search?q=${encodeURIComponent(t)}">${t}</a>`).join('')}</div></div></div></section>
+ <div class="wrap scenes">${topline('你遇到了什么？','guides','全部指南')}<div class="themes">${Object.keys(cats).map(c=>`<a href="#guides?cat=${c}" class="theme" style="--tint:${cats[c][3]}"><div><h3>${cats[c][0]}</h3><p>${cats[c][1]}</p></div><span class="go">${icon('right',15)}</span>${art(c)}</a>`).join('')}</div></div>
+ ${reel()}<section class="popularlist"><div class="wrap">${topline('这些情况，先做什么？','guides','查看全部')}<div class="answers">${['alone-3','home-2','scam-2','health-1','conflict-1','outdoor-1'].map(k=>{const g=guides.find(y=>y.id===k);return `<a href="${detailURL(g)}"><span class="artbox" style="background:${cats[g.category][3]}">${art(g.category)}</span><strong>${esc(g.title)}</strong>${icon('right')}</a>`}).join('')}</div></div></section>
  <section class="wrap picks">${topline('精选开源项目','projects?mode=top','精选 20 项')}<div class="grid">${[2,16,14].map(i=>card(projects.find(x=>x.rank===i))).join('')}</div></section>
  <section class="wrap picks origins">${topline('全球安全资源','sources','全部资源')}<div class="grid">${['conflict-1','home-2','child-3'].map(k=>card(sources.find(x=>x.guide===k))).join('')}</div></section>`
 }
@@ -1997,9 +2187,10 @@ function card(x){
 function library(){
  const cross=page==='search'||page==='saved';let data=cross?(page==='saved'?records.filter(x=>saved.has(x.key)):records):collections[page];
  let heading=labels[page];
- const desc={guides:`按问题查找建议，继续阅读对应的机构原文。`,projects:`从 ${projects.length} 个 GitHub 项目中找灵感。精选顺序按场景相关性和学习价值编排，星标记录于 2026 年 12 月 13 日。`,sources:`按主题查阅 ${sources.length} 份一手资料。使用前请核对原文的适用地区和最新说明。`,saved:'收藏仅保存在当前浏览器中。使用共用设备时，请留意个人隐私。',search:state.q?'跨场景指南、开源项目和全球资源查找。':'输入关键词，或按下方分类浏览。'};
+ const desc={guides:`点开一个问题，查看步骤和出处。`,projects:`从 ${projects.length} 个 GitHub 项目中查看功能与局限。星标统计于 2026 年 12 月 13 日。`,sources:`按主题查阅 ${sources.length} 份一手资料。使用前请核对原文的适用地区和最新说明。`,saved:'收藏仅保存在当前浏览器中。使用共用设备时，请留意个人隐私。',search:state.q?'结果包括指南、项目和机构原文。':'输入关键词，或按下方分类浏览。'};
  let cat=Object.hasOwn(cats,state.cat)?state.cat:'';
- let sorted=data.map(x=>({x,score:score(x,state.q||'')})).filter(y=>y.score&&(!cat||y.x.category===cat)).sort((a,b)=>b.score-a.score).map(y=>y.x);
+ const request=query(state.q||'');
+ let sorted=data.map(x=>({x,score:score(x,request)})).filter(y=>y.score&&(!cat||y.x.category===cat)).sort((a,b)=>b.score-a.score).map(y=>y.x);
  let filter='';
  if(cross){
   filter=`<div class="seg">${[['','全部'],...Object.entries(kinds)].map(([v,l])=>paramLink({tab:v},l+' '+sorted.filter(x=>!v||x.kind===v).length,(state.tab||'')===v)).join('')}</div>`;
@@ -2015,22 +2206,33 @@ function library(){
  }
  const catbar=`<div class="catbar" aria-label="按场景筛选">${paramLink({cat:''},'全部场景',!cat)}${Object.keys(cats).map(c=>paramLink({cat:c},cats[c][0],cat===c)).join('')}</div>`;
  const noSaved=page==='saved'&&!data.length;
- const noResult=`<div class="empty">${icon(noSaved?'save':'search',38)}<h2>${noSaved?'还没有收藏':'没有匹配的内容'}</h2><p>${noSaved?'点击指南、项目或资源上的书签，就能在这里找到它。':'换个关键词，或清除筛选再试。'}</p><a class="primary" href="#${noSaved?'guides':page}">${noSaved?'浏览场景指南':'清除筛选'}</a></div>`;
+ const noResult=`<div class="empty">${icon(noSaved?'save':'search',38)}<h2>${noSaved?'还没有收藏':'没有匹配的内容'}</h2><p>${noSaved?'点一下书签，就能在这里找到指南、项目或原文。':'试试更短的说法，例如“走失”或“地震”。如果正处于危险，请联系当地紧急服务。'}</p><a class="primary" href="#${noSaved?'guides':page}">${noSaved?'浏览场景指南':'清除筛选'}</a></div>`;
+ const best=page==='search'&&state.q&&sorted[0]?.kind==='guides'&&request.id===sorted[0].id?sorted[0]:null;
+ const lead=best?`<article class="best entry guides"><a class="bodylink" href="${esc(detailURL(best))}"><h3>${esc(best.title)}</h3><strong>${esc(best.summary)}</strong><b>查看步骤${icon('right',15)}</b></a>${bookmark(best)}</article>`:'';
  const moreButton=sorted.length>more?`<button class="more" data-action="more">显示更多（剩余 ${sorted.length-more}）</button>`:'';
- const related=cat&&!state.q&&page==='guides'?`<div class="further"><div>${art(cat)}<strong>继续了解${cats[cat][0]}</strong></div><a href="#projects?cat=${cat}">查看项目${icon('right',15)}</a><a href="#sources?cat=${cat}">查看原文${icon('right',15)}</a></div>`:'';
- return `<div class="wrap library"><div class="libtitle"><div><h1>${esc(heading)}</h1><p>${desc[page]}</p></div>${searchForm(false,state.q||'')}</div>
- ${noSaved?'':catbar}<div class="toolbar">${noSaved?'':filter}<div class="count">${state.q?`<a href="${esc(url(page,{...state,q:'',open:''}))}" title="清除搜索">${esc(state.q)}${icon('close',14)}</a>`:''}共 ${sorted.length} 项</div></div>
- ${sorted.length?`<div class="grid">${sorted.slice(0,more).map(card).join('')}</div>${moreButton}`:noResult}${related}</div>`
+ const related=cat&&!state.q&&page==='guides'?`<div class="further"><div>${art(cat)}<strong>${cats[cat][0]}资料</strong></div><a href="#projects?cat=${cat}">查看项目${icon('right',15)}</a><a href="#sources?cat=${cat}">查看原文${icon('right',15)}</a></div>`:'';
+ return `<div class="wrap library ${best?'hasbest':''}"><div class="libtitle"><div><h1>${esc(heading)}</h1><p>${desc[page]}</p></div>${searchForm(false,state.q||'')}</div>
+ ${lead}${noSaved?'':catbar}<div class="toolbar">${noSaved?'':filter}<div class="count">${state.q?`<a href="${esc(url(page,{...state,q:'',open:''}))}" title="清除搜索">${esc(state.q)}${icon('close',14)}</a>`:''}共 ${sorted.length} 项</div></div>
+ ${sorted.length?`<div class="grid">${sorted.slice(best?1:0,more).map(card).join('')}</div>${moreButton}`:noResult}${related}</div>`
 }
 const dialog=$('#popup');
 function closeMenu(){$('#navigation')?.classList.remove('visible');$('.burger')?.setAttribute('aria-expanded','false')}
 function showDialog(html,cl=''){
- closeMenu();dialog.className=cl;dialog.innerHTML=`<div class="window"><div class="dialogtop"><button data-action="close" aria-label="关闭">${icon('close',23)}</button></div>${html}</div>`;
+ closeMenu();document.body.appendChild($('#notice'));const inner=`<div class="window"><div class="dialogtop"><span class="inplace" role="status"></span><button data-action="close" aria-label="关闭">${icon('close',23)}</button></div>${html}</div>`;
+ if(dialog.open&&cl==='help'&&state.open){
+  dialog.querySelector('video')?.pause();
+  dialog.querySelector('#dialogtitle').id='pausedtitle';
+  dialog.querySelector('.window').hidden=true;
+  dialog.insertAdjacentHTML('beforeend',inner)
+ }else dialog.innerHTML=inner;
+ dialog.className=cl;
  if(!dialog.open){lastFocus=document.activeElement;dialog.showModal()}
- dialog.scrollTop=0;document.documentElement.classList.add('locked');dialog.querySelector('[data-action=close]').focus({preventScroll:true})
+ dialog.scrollTop=0;document.documentElement.classList.add('locked');dialog.querySelector('.window:not([hidden]) [data-action=close]').focus({preventScroll:true})
 }
 function hideDialog(){
+ dialog.querySelector('video')?.pause();
  if(dialog.open)dialog.close();
+ document.body.appendChild($('#notice'));
  document.documentElement.classList.remove('locked');
  if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true});
  lastFocus=null;
@@ -2040,13 +2242,17 @@ function closeDetails(){
  hideDialog();document.title=(page==='home'?'生活安全与应急准备':labels[page])+' · 安心指南'
 }
 const originLine=s=>external(s.url,`<span><b>${esc(s.title)}</b><small>${esc(s.org)} · ${esc(s.region)} · ${esc(s.lang)}</small></span>`,'originrow');
+function plan(){
+ return `<section class="plan"><h3>留给亲友的行程单</h3><p>打印后手写，交给不同行的亲友。请勿公开发布。</p>${['出发时间与地点','同行人员与联系方式','计划路线与终点','预计返回时间','逾期失联，联系谁'].map(label=>`<div><span>${label}</span><i></i></div>`).join('')}</section>`
+}
 function detail(x){
  const g=x.kind==='guides'?x:guides.find(g=>g.id===x.guide);
  let content;
  if(g){
+  const clip=!offline&&films.find(f=>f.id===g.id);
   const similar=(relatedProjects[g.id]||[]).map(v=>projects.find(y=>typeof v==='number'?y.rank===v:y.name===v)).filter(Boolean);
-  content=`<div class="detailmain"><div class="detailtag">${stamp(g)}${bookmark(g)}</div><h2 id="dialogtitle">${esc(g.title)}</h2><p class="deck">${esc(g.summary)}</p><ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class="guideaction"><button data-action="print">${icon('print',18)}打印或存为 PDF</button><button data-action="help">${icon('phone',16)}紧急电话</button></div>
-  <h3>参考原文</h3>${g.sources.map(originLine).join('')}${similar.length?`<div class="related"><h3>相关开源项目</h3>${similar.map(y=>`<a href="${esc(detailURL(y))}"><span>${esc(y.name)}</span>${icon('right',17)}</a>`).join('')}</div>`:''}<p class="smallnote">用于学习与准备。现场处置听从当地专业人员指引。</p></div>`
+  content=`<div class="detailmain"><div class="detailtag">${stamp(g)}<span class="guide-tools"><button class="fast-help" data-action="help">${icon('phone',16)}紧急电话</button>${bookmark(x)}</span></div><h2 id="dialogtitle">${esc(g.title)}</h2><p class="deck">${esc(g.summary)}</p><ol>${g.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${g.id==='outdoor-2'?plan():''}<div class="guideaction"><button data-action="print">${icon('print',18)}打印或存为 PDF</button></div>
+  ${clip?`<details class="watchtext"><summary>看 18 秒短片</summary>${player(clip)}</details>`:''}<h3>参考原文</h3>${x.kind==='sources'?`<p class="via">你从「${esc(x.title)}」进入这份指南。</p>`:''}${g.sources.map(originLine).join('')}${similar.length?`<div class="related"><h3>相关开源项目</h3>${similar.map(y=>`<a href="${esc(detailURL(y))}"><span>${esc(y.name)}</span>${icon('right',17)}</a>`).join('')}</div>`:''}<p class="smallnote">用于学习与准备。现场处置听从当地专业人员指引。</p></div>`
  }else{
   content=`<div class="detailmain"><div class="detailtag">${stamp(x)}${bookmark(x)}</div><h2 id="dialogtitle">${esc(x.name)}</h2><p class="deck">${esc(x.summary)}</p>
   <div class="actionlinks">${repoLink(x)}${x.site?siteLink(x):''}</div>
@@ -2056,11 +2262,24 @@ function detail(x){
  }
  showDialog(content,'detail')
 }
+let scrollBeforeHelp=0;
+function dismiss(){
+ if(dialog.classList.contains('help')&&state.open){
+  const previous=dialog.querySelector('.window[hidden]');
+  if(previous){
+   dialog.querySelector('.window:not([hidden])').remove();
+   previous.hidden=false;dialog.className='detail';previous.querySelector('#pausedtitle').id='dialogtitle'
+  }else render();
+  dialog.scrollTop=scrollBeforeHelp;
+  dialog.querySelector('.fast-help')?.focus({preventScroll:true})
+ }else closeDetails()
+}
 function help(){
+ scrollBeforeHelp=dialog.scrollTop;
  showDialog(`<div class="detailmain"><h2 id="dialogtitle">紧急电话</h2><p class="deck">以下号码适用于中国大陆。身处其他地区时，请联系当地紧急服务。</p><div class="phones">${[['110','公安报警'],['119','火警救援'],['120','医疗急救'],['122','交通事故报警']].map(([v,t])=>`<a href="tel:${v}"><span>${icon('phone',19)}${t}</span><b>${v}</b></a>`).join('')}</div><p>说明你在哪里、发生了什么、是否有人受伤，听从接警人员指引。</p><p class="smallnote">本站不接收或转发求助。点击号码可在支持的设备上打开拨号功能。</p>${external('https://www.cneb.gov.cn/kepuku/kpzsk/','国家应急广播网 · 应急电话')}</div>`,'help')
 }
 function about(){
- showDialog(`<div class="detailmain"><h2 id="dialogtitle">关于安心指南</h2><p class="deck">平时多了解一个场景，遇事时就多一个选择。</p><h3>指南怎么整理？</h3><p>我们根据各国公共机构、国际组织与公益团队的公开资料编写中文摘要，并在每篇指南中附上来源。不同地区的制度和服务有差异，请核对当地最新指引。内容尚未经独立医疗或民防专业审核。</p><h3>怎样选出开源项目？</h3><p>精选 20 项沿用前期场景调研的推荐顺序，主要看问题相关性、人群覆盖和可借鉴的设计。其余项目供延伸阅读。星标反映关注度，项目功能来自作者自述。</p><h3>隐私与离线阅读</h3><p>本站不需要注册，收藏只保存在当前浏览器。搜索词可能留在浏览历史中。离线版包含指南、项目介绍与来源目录，访问原站需要联网。所有项目预览和商标归各自权利人所有。</p><p class="smallnote">资料整理于 2026 年 12 月 13 日。</p>${external('https://github.com/wulinjun007/safety-guide/issues','反馈资料问题')}</div>`)
+ showDialog(`<div class="detailmain"><h2 id="dialogtitle">关于安心指南</h2><p class="deck">每篇指南都附原文。请先核对适用地区，遇到紧急危险请立即联系当地紧急服务。</p><h3>指南从哪里来？</h3><p>我们根据各国公共机构、国际组织与公益团队的公开资料编写中文摘要，并在每篇指南中附上来源。不同地区的制度和服务有差异，请核对当地最新指引。内容尚未经独立医疗或民防专业审核。</p><h3>怎样选出开源项目？</h3><p>精选 20 项沿用前期场景调研的推荐顺序，主要看问题相关性、人群覆盖和可借鉴的设计。其余项目供延伸阅读。星标反映关注度，项目功能来自作者自述。</p><h3>隐私与离线阅读</h3><p>本站不需要注册，收藏只保存在当前浏览器。搜索词可能留在浏览历史中。离线版包含指南、项目介绍与来源目录，访问原站需要联网。离线版不含视频和网站截图。场景图为 AI 辅助创作的示意图，短片按所附原文编排。项目预览和商标归各自权利人所有。</p><p class="smallnote">资料整理于 2026 年 12 月 13 日。</p>${external('https://github.com/wulinjun007/safety-guide/issues','反馈资料问题')}</div>`)
 }
 function render(force=false){
  const [view,qs]=location.hash.slice(1).split('?');page=Object.hasOwn(labels,view)?view:'home';
@@ -2068,7 +2287,7 @@ function render(force=false){
  for(const k of ['q','cat','mode','tab','lang','open']){const v=params.get(k);if(v)state[k]=v.slice(0,160)}
  const list=url(page,{...state,open:''});
  if(lastList!==list||force){
-  let changed=list!==lastList;if(changed){more=24;hideDialog()}
+  let changed=list!==lastList;if(changed){$('#notice').classList.remove('show');more=24;hideDialog()}
   lastList=list;nav(page);$('#main').innerHTML=page==='home'?home():library();
   if(changed)window.scrollTo(0,0)
  }
@@ -2084,29 +2303,41 @@ document.addEventListener('submit',e=>{
 });
 document.addEventListener('click',e=>{
  const el=e.target.closest('button,a');
- if(!el){if(e.target===dialog)closeDetails();else closeMenu();return}
+ if(el?.dataset.film){playFilm(el.dataset.film);return}
+ if(!el){if(e.target===dialog)dismiss();else closeMenu();return}
  if(el.hasAttribute('data-save')){
   const id=el.dataset.save;let x=records.find(v=>v.key===id);if(!x)return;
   const pos=dialog.scrollTop;saved.has(id)?saved.delete(id):saved.add(id);
   let ok=true;try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{ok=false}
   $$('[data-save]').filter(z=>z.dataset.save===id).forEach(b=>{b.classList.toggle('on',saved.has(id));b.setAttribute('aria-pressed',String(saved.has(id)));b.setAttribute('aria-label',(saved.has(id)?'取消收藏':'收藏')+x.title)});
-  if(page==='saved')$('#main').innerHTML=library();
+  if(page==='saved'){
+   const i=$$('.entry .save').indexOf(el);
+   $('#main').innerHTML=library();
+   const next=$$('.entry .save')[Math.max(0,i)]||$('.entry .save')||$('.empty .primary')||$('#main');
+   if(dialog.open)lastFocus=next;else next.focus({preventScroll:true})
+  }
   if(dialog.open)dialog.scrollTop=pos;
   notice(ok?(saved.has(id)?'已加入我的收藏':'已取消收藏'):'浏览器限制存储，本次访问有效');return
  }
  switch(el.dataset.action){
   case 'menu':el.setAttribute('aria-expanded',String($('#navigation').classList.toggle('visible')));return;
-  case 'more':{let from=more;more+=18;$('#main').innerHTML=library();$$('.grid .entry')[from]?.querySelector('.bodylink')?.focus({preventScroll:true});break}
+  case 'more':{let from=more;more+=18;$('#main').innerHTML=library();$$('.entry')[from]?.querySelector('.bodylink')?.focus({preventScroll:true});break}
   case 'help':help();break;
   case 'about':about();break;
   case 'print':window.print();break;
-  case 'close':if(dialog.classList.contains('help')&&state.open)render();else closeDetails();break;
+  case 'close':dismiss();break;
  }
  if(el.classList.contains('skip')){e.preventDefault();$('#main').focus();return}
  if(el.tagName==='A'&&el.getAttribute('href')===location.hash){e.preventDefault();render();if(!state.open)window.scrollTo(0,0)}
  closeMenu()
 });
-dialog.addEventListener('cancel',ev=>{ev.preventDefault();if(dialog.classList.contains('help')&&state.open)render();else closeDetails()});
+dialog.addEventListener('timeupdate',event=>{
+ const v=event.target;if(v.tagName!=='VIDEO')return;
+ const active=Math.min(2,Math.floor(v.currentTime/6));
+ v.parentNode?.querySelectorAll('.captions>div').forEach((node,i)=>{node.hidden=i!==active})
+},true);
+dialog.addEventListener('toggle',e=>{if(e.target.matches('details')&&!e.target.open)e.target.querySelector('video')?.pause()},true);
+dialog.addEventListener('cancel',ev=>{ev.preventDefault();dismiss()});
 window.addEventListener('hashchange',()=>render());
 window.addEventListener('keydown',e=>{
  if(e.key==='Escape')closeMenu();
